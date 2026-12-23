@@ -1,6 +1,6 @@
 <div align="center">
 
-# IndicTrans2-SimpleHindi
+# IndicTrans2-SimpleHindi - Pre-release
 
 **Lightweight LoRA Adapter for Natural, Everyday English-to-Simple-Hindi Translation**
 
