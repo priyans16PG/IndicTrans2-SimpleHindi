@@ -163,7 +163,7 @@ IndicTrans2-SimpleHindi/
 
 ## 📝 Release Notes
 
-### `v1.0.1` (Stable)
+### `v1.0.1` (Pre-release can have some bugs)
 - **Modern Tech & Workplace Loanword Refresh:** Gentle continuation patch (`lr=3e-5`, 2 epochs) on 200 modern tech/slang pairs + 250 `v1.0.0` replay pairs (`eval_loss=1.1733`). Restored everyday tech terms (*एरर मैसेज*, *ग्रुप में शेयर*, *वर्क कल्चर*, *क्वांटाइज्ड मॉडल*, *प्राइवेट डेटा*, *कंज्यूमर जीपीयू*, *वर्क सेव*) while preserving `v1.0.0`'s paragraph flow and pronoun consistency.
 
 ### `v1.0.0` (Pre-release can have some bugs)
