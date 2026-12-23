@@ -166,7 +166,7 @@ IndicTrans2-SimpleHindi/
 ### `v1.0.1` (Stable)
 - **Modern Tech & Workplace Loanword Refresh:** Gentle continuation patch (`lr=3e-5`, 2 epochs) on 200 modern tech/slang pairs + 250 `v1.0.0` replay pairs (`eval_loss=1.1733`). Restored everyday tech terms (*एरर मैसेज*, *ग्रुप में शेयर*, *वर्क कल्चर*, *क्वांटाइज्ड मॉडल*, *प्राइवेट डेटा*, *कंज्यूमर जीपीयू*, *वर्क सेव*) while preserving `v1.0.0`'s paragraph flow and pronoun consistency.
 
-### `v1.0.0` (Stable)
+### `v1.0.0` (Pre-release can have some bugs)
 - **First Stable Release:** Graduated from beta after passing the 30-sentence standard suite, 27-item stress test, and 30-item v3 benchmark.
 - **Enhanced Storytelling & Non-Fiction Fluency:** Fine-tuned on modern conversational prose and narrative pairs while retaining everyday tech and workplace loanwords.
 - **Built-In Paragraph Sentence Splitting:** Automatic `split_sentences()` pipeline in `inference.py` and `chat.py` (preserving abbreviations and `\n` breaks) for reliable multi-sentence paragraph translation.
